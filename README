@@ -10,3 +10,5 @@ Three possibilities are offered to highlight code:
 . via a module view (geshi/highlight) that can be used to highlight any file within the eZ Publish root directory
 
 A php script is included to update the included content.ini file with all the languages known to GeSHi after eg. an upgrade.
+
+**Official status:** Officially Approved for Exponential 6.
