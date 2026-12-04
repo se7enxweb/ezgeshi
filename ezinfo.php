@@ -5,7 +5,7 @@ class ezshInfo
     static function info()
     {
         return array( 'Name' => "eZ Geshi (a.k.a. eZSH, a.k.a. eZ Syntax Highlighter)",
-                      'Version' => "0.0.0.1",
+                      'Version' => "0.0.0.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) 2005-2012 Lukasz Serwatka",
                       'License' => "GNU General Public License v2.0",

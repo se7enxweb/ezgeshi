@@ -1,7 +1,7 @@
 {
-    "name": "gggeek/ezsh",
+    "name": "se7enxweb/ezgeshi",
     "type": "exponential-extension",
-    "description": "A port of the 'eZ Syntax Highlighter' extension originally written by Lukasz Serwatka, updated to the latest eZ Publish and GeSHi versions.",
+    "description": "Highlights source code in Exponential content with GeSHi, including template and INI files.",
     "license": "GPL-2.0-or-later",
     "homepage": "http://projects.ez.no/ezgeshi",
     "minimum-stability": "dev",
